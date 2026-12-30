@@ -1,0 +1,32 @@
+2026-09-16 20:27:08,284 INFO vsagnn.eval: using saved validation thresholds from artifacts/runs/wild_cpu_seed42_continued/thresholds.json
+2026-09-16 20:29:23,264 INFO vsagnn.eval: cross-dataset evaluation complete train=wild test=solidifi output=artifacts/runs/wild_cpu_seed42_continued/cross_solidifi.json
+class              precision  recall  F1  AUROC  support
+--------------------------------------------------------
+reentrancy                0.7460  0.9592  0.8393  0.9941       49
+arithmetic                0.0978  0.1837  0.1277  0.4973       49
+unchecked_call            0.0000  0.0000  0.0000  0.1535       49
+timestamp                 0.5949  0.9592  0.7344  0.9638       49
+access_control            0.5714  0.9796  0.7218  0.9897       49
+front_running             0.7500  0.6735  0.7097  0.9603       49
+denial_of_service         0.0000  0.0000  0.0000    n/a          0
+bad_randomness            0.0000  0.0000  0.0000    n/a          0
+--------------------------------------------------------
+macro F1 (supported classes only): 0.5221
+macro F1 (all classes):            0.3916
+weighted F1:                       0.3916
+micro F1:                          0.3095
+class              precision  recall  F1  AUROC  support
+--------------------------------------------------------
+reentrancy                0.7460  0.9592  0.8393  0.9941       49
+arithmetic                0.0978  0.1837  0.1277  0.4973       49
+unchecked_call            0.0000  0.0000  0.0000  0.1535       49
+timestamp                 0.5949  0.9592  0.7344  0.9638       49
+access_control            0.5714  0.9796  0.7218  0.9897       49
+front_running             0.7500  0.6735  0.7097  0.9603       49
+denial_of_service         0.0000  0.0000  0.0000    n/a          0
+bad_randomness            0.0000  0.0000  0.0000    n/a          0
+--------------------------------------------------------
+macro F1 (supported classes only): 0.5221
+macro F1 (all classes):            0.3916
+weighted F1:                       0.3916
+micro F1:                          0.3095

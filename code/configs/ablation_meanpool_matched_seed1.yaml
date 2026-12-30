@@ -1,0 +1,48 @@
+# Attention-control experiment (29 Sep 2026): mean pooling with the two-layer heads of VS-GNN (no attention), on the seed-1 split frozen to that run's contract lists,
+# paired against the split's VS-GNN run. Configuration of wild_seed1.yaml otherwise. Section 4.7 of the thesis.
+seed: 1
+device: auto
+data:
+  dataset: wild
+  batch_size: 8
+  demo_limit: 24
+  test_ratio: 0.2
+  val_ratio: 0.2
+  frozen_split: data/frozen_splits/wild_seed1.json
+  raw_paths:
+    smartbugs: data/raw/smartbugs
+    solidifi: data/raw/solidifi
+    messiq: data/raw/messiq
+    etherscan: data/raw/etherscan
+    merged: data/raw/merged
+    wild: data/raw/wild
+paths:
+  data_dir: data
+  raw_dir: data/raw
+  output_dir: artifacts_ablation_meanpool_matched_seed1
+  checkpoint_dir: artifacts_ablation_meanpool_matched_seed1/checkpoints
+  report_dir: artifacts_ablation_meanpool_matched_seed1/reports
+model:
+  hidden_dim: 128
+  num_layers: 3
+  num_heads: 4
+  dropout: 0.2
+  variant: base_gnn_matched
+training:
+  epochs: 40
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 8
+  class_weighting: true
+  class_weight_smoothing: 1.0
+  scheduler:
+    enabled: true
+    factor: 0.5
+    patience: 3
+    min_lr: 1.0e-06
+  augmentation:
+    node_dropout: 0.1
+    edge_dropout: 0.1
+    feature_noise: 0.01
+  max_pos_weight: 20.0
+  selection_metric: macro_f1_tuned

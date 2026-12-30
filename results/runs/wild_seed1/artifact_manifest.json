@@ -1,0 +1,57 @@
+{
+  "config_hash": "d092bdbcfae47772b366f5ffd71ab4dcba0f8b3ba1bacd632a4cf3ee09cf14de",
+  "dataset_manifest_hashes": {
+    "artifacts_seed1/split_manifest.json": "9dd5738b5398ee824776ba10c2b4656d7cf29f34e30b006c7208572419a82795"
+  },
+  "dependency_lock_hash": "4a32d058a636dadfaf678b3bc82f6f6b7c62f41ef1ea6d7ea81d28fdd8b76022",
+  "extra": {
+    "stage": "evaluate_cross_dataset",
+    "test_dataset": "smartbugs",
+    "train_dataset": "wild"
+  },
+  "graph_schema": {
+    "edge_types": [
+      "AST_parent",
+      "CFG_next",
+      "CFG_branch",
+      "CFG_loop_back",
+      "CALL_internal",
+      "CALL_external",
+      "CALL_delegate",
+      "CALL_static",
+      "DFG_def_use",
+      "DFG_state_read",
+      "DFG_state_update",
+      "MODIFIER_APPLIES",
+      "INHERITS"
+    ],
+    "feature_dim": 64,
+    "node_types": [
+      "Contract",
+      "Function",
+      "Modifier",
+      "Statement",
+      "Expression",
+      "Variable"
+    ],
+    "numeric_features": [
+      "is_public",
+      "is_private",
+      "is_external",
+      "is_internal",
+      "is_payable",
+      "is_view",
+      "is_pure",
+      "has_call",
+      "has_delegatecall",
+      "has_staticcall",
+      "uses_timestamp",
+      "is_state_variable"
+    ],
+    "schema_version": "3",
+    "structured_hash_dim": 32
+  },
+  "graph_schema_hash": "472de8db88202287358b71385d9d2778828c0f5191e2a9a9b195400d3029c0ea",
+  "random_seed": 1,
+  "timestamp": "2026-09-16T15:41:19.449529+00:00"
+}

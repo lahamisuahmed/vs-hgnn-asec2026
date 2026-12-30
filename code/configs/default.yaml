@@ -1,0 +1,44 @@
+seed: 42
+device: cpu
+data:
+  dataset: smartbugs
+  batch_size: 8
+  demo_limit: 24
+  test_ratio: 0.05
+  val_ratio: 0.15
+  raw_paths:
+    smartbugs: data/raw/smartbugs
+    solidifi: data/raw/solidifi
+    messiq: data/raw/messiq
+    etherscan: data/raw/etherscan
+    merged: data/raw/merged
+    wild: data/raw/wild
+paths:
+  data_dir: data
+  raw_dir: data/raw
+  output_dir: artifacts
+  checkpoint_dir: artifacts/checkpoints
+  report_dir: artifacts/reports
+model:
+  hidden_dim: 128
+  num_layers: 3
+  num_heads: 4
+  dropout: 0.2
+training:
+  epochs: 40
+  lr: 0.001
+  weight_decay: 0.0001
+  patience: 8
+  class_weighting: true
+  class_weight_smoothing: 1.0
+  scheduler:
+    enabled: true
+    factor: 0.5
+    patience: 3
+    min_lr: 1.0e-06
+  augmentation:
+    node_dropout: 0.1
+    edge_dropout: 0.1
+    feature_noise: 0.01
+  max_pos_weight: 20.0
+  selection_metric: macro_f1_tuned

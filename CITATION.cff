@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "VS-HGNN: Vulnerability-Specific Attention over Typed Contract Graphs for Leakage-Controlled Smart Contract Vulnerability Detection"
+type: software
+license: MIT
+authors:
+  - family-names: Ahmed
+    given-names: Hamisu Lawal
+    affiliation: Nile University of Nigeria
+  - family-names: Mahmud
+    given-names: Nurudeen Ibrahim
+    affiliation: Nile University of Nigeria
+  - family-names: Suleiman
+    given-names: Muhammad Aliyu
+    affiliation: Nile University of Nigeria
+  - family-names: Ibrahim
+    given-names: Salisu Yusuf
+    affiliation: Nile University of Nigeria
+preferred-citation:
+  type: conference-paper
+  title: "VS-HGNN: Vulnerability-Specific Attention over Typed Contract Graphs for Leakage-Controlled Smart Contract Vulnerability Detection"
+  authors:
+    - family-names: Ahmed
+      given-names: Hamisu Lawal
+    - family-names: Mahmud
+      given-names: Nurudeen Ibrahim
+    - family-names: Suleiman
+      given-names: Muhammad Aliyu
+    - family-names: Ibrahim
+      given-names: Salisu Yusuf
+  collection-title: "Proceedings of the 7th International Electronic Conference on Applied Sciences (ASEC 2026)"
+  publisher:
+    name: MDPI
+  year: 2026
+  url: "https://sciforum.net/paper/38861"

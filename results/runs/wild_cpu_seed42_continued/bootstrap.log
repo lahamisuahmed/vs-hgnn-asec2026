@@ -1,0 +1,14 @@
+n=4293 B=2000
+model                  macro-F1 0.864  95% CI 0.849 to 0.877
+heuristic              macro-F1 0.313  95% CI 0.304 to 0.322
+majority               macro-F1 0.000  95% CI 0.000 to 0.000
+negative               macro-F1 0.000  95% CI 0.000 to 0.000
+stable_random          macro-F1 0.155  95% CI 0.145 to 0.166
+tfidf_logreg           macro-F1 0.760  95% CI 0.742 to 0.776
+graph_summary_logreg   macro-F1 0.393  95% CI 0.381 to 0.405
+model - heuristic      delta +0.551  CI +0.535 to +0.567  p=0.0000
+model - majority       delta +0.864  CI +0.849 to +0.877  p=0.0000
+model - negative       delta +0.864  CI +0.849 to +0.877  p=0.0000
+model - stable_random  delta +0.708  CI +0.691 to +0.725  p=0.0000
+model - tfidf_logreg   delta +0.104  CI +0.088 to +0.120  p=0.0000
+model - graph_summary_logreg delta +0.470  CI +0.454 to +0.487  p=0.0000

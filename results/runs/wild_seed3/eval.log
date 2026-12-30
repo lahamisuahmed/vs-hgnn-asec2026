@@ -1,0 +1,35 @@
+2026-09-17 06:34:06,578 INFO vsagnn.eval: per-contract predictions written to artifacts/runs/wild_mac_seed3/eval_in_domain_predictions.jsonl
+2026-09-17 06:34:06,579 INFO vsagnn.eval: evaluation complete on dataset=wild
+class              precision  recall  F1  AUROC  support
+--------------------------------------------------------
+reentrancy                0.8824  0.9487  0.9143  0.9887     1052
+arithmetic                0.9508  0.9903  0.9702  0.9860     1757
+unchecked_call            0.9439  0.8894  0.9158  0.9933      208
+timestamp                 0.8293  0.7158  0.7684  0.9904      190
+access_control            0.8652  0.7064  0.7778  0.9797      109
+front_running             0.6803  0.8384  0.7511  0.9741      198
+denial_of_service         0.9226  0.9404  0.9314  0.9961      520
+bad_randomness            0.0000  0.0000  0.0000    n/a          0
+--------------------------------------------------------
+macro F1 (supported classes only): 0.8613
+macro F1 (all classes):            0.7536
+weighted F1:                       0.8510
+micro F1:                          0.9226
+2026-09-17 06:34:09,655 INFO vsagnn.eval: using saved validation thresholds from artifacts/runs/wild_mac_seed3/thresholds.json
+2026-09-17 06:34:11,242 INFO vsagnn.eval: cross-dataset evaluation complete train=wild test=smartbugs output=artifacts/runs/wild_mac_seed3/cross_smartbugs_curated.json
+class              precision  recall  F1  AUROC  support
+--------------------------------------------------------
+reentrancy                0.4030  0.8710  0.5510  0.7745       31
+arithmetic                0.1413  0.8667  0.2430  0.4619       15
+unchecked_call            0.6145  0.9808  0.7556  0.8962       52
+timestamp                 1.0000  0.4000  0.5714  0.9927        5
+access_control            0.2500  0.1765  0.2069  0.5595       17
+front_running [!]         0.0435  0.2500  0.0741  0.7210        4
+denial_of_service         0.1667  0.8333  0.2778  0.8223        6
+bad_randomness            0.0563  1.0000  0.1067  0.4356        8
+--------------------------------------------------------
+macro F1 (supported classes only): 0.3483
+macro F1 (all classes):            0.3483
+weighted F1:                       0.3483
+micro F1:                          0.3735
+[!] = fewer than 5 positive test examples — metrics unreliable

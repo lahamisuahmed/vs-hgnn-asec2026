@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vsagnn-core"
+version = "0.1.0"
+description = "Vulnerability-Specific Attention GNN for smart contract vulnerability detection (core runnable program, without thesis/report-generation tooling)"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Hamisu Ahmed Lawal" }]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scikit-learn>=1.3",
+  "torch>=2.1",
+  "torch-geometric>=2.4",
+  "py-solc-x>=1.12",
+  "requests>=2.31",
+  "pyyaml>=6.0",
+  "tqdm>=4.65",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+vsagnn-prepare = "vsagnn.scripts.prepare_data:main"
+vsagnn-fetch = "vsagnn.scripts.fetch_datasets:main"
+vsagnn-validate = "vsagnn.scripts.validate_benchmarks:main"
+vsagnn-train = "vsagnn.scripts.train:main"
+vsagnn-bootstrap = "vsagnn.scripts.bootstrap:main"
+vsagnn-slither = "vsagnn.scripts.slither_baseline:main"
+vsagnn-mythril = "vsagnn.scripts.mythril_baseline:main"
+vsagnn-dive-analysis = "vsagnn.scripts.dive_analysis:main"
+vsagnn-calibrate = "vsagnn.scripts.calibrate:main"
+vsagnn-build-wild-dive = "vsagnn.data.wild_dive:main"
+vsagnn-merge-predictions = "vsagnn.scripts.merge_predictions:main"
+vsagnn-source-breakdown = "vsagnn.scripts.source_breakdown:main"
+vsagnn-fair-compare = "vsagnn.scripts.fair_compare:main"
+vsagnn-ga-search = "vsagnn.scripts.ga_search:main"
+vsagnn-arch-search = "vsagnn.scripts.arch_search:main"
+vsagnn-transfer-analysis = "vsagnn.scripts.transfer_analysis:main"
+vsagnn-eval = "vsagnn.scripts.evaluate:main"
+vsagnn-live = "vsagnn.scripts.live_test:main"
+vsagnn-leakage-audit = "vsagnn.scripts.leakage_audit:main"
+vsagnn-build-audit-sets = "vsagnn.data.audit_sets:main"
+vsagnn-audit-operating-points = "vsagnn.scripts.audit_operating_points:main"
+vsagnn-audit-breakdown = "vsagnn.scripts.audit_breakdown:main"
+vsagnn-audit-ft-report = "vsagnn.scripts.audit_ft_report:main"
+vsagnn-fair-baselines = "vsagnn.scripts.fair_baselines:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

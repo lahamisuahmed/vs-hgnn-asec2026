@@ -1,0 +1,1 @@
+pragma solidity ^0.8.19; contract S { function f(uint x) external pure returns(uint){ return x + 1; } }

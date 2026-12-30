@@ -1,0 +1,88 @@
+/home/claude/phd/vshgnn/.venv/lib/python3.11/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/claude/phd/vshgnn/.venv/lib/python3.11/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/claude/phd/vshgnn/.venv/lib/python3.11/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/claude/phd/vshgnn/.venv/lib/python3.11/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/claude/phd/vshgnn/.venv/lib/python3.11/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/claude/phd/vshgnn/.venv/lib/python3.11/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+/home/claude/phd/vshgnn/.venv/lib/python3.11/site-packages/sklearn/linear_model/_logistic.py:469: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+2026-09-16 20:19:39,109 INFO vsagnn.eval: per-contract predictions written to artifacts/runs/wild_cpu_seed42_continued/eval_in_domain_predictions.jsonl
+2026-09-16 20:19:39,110 INFO vsagnn.eval: evaluation complete on dataset=wild
+class              precision  recall  F1  AUROC  support
+--------------------------------------------------------
+reentrancy                0.9317  0.9446  0.9381  0.9893     1083
+arithmetic                0.9722  0.9856  0.9788  0.9908     1736
+unchecked_call            0.8839  0.9252  0.9041  0.9920      214
+timestamp                 0.6979  0.8497  0.7664  0.9864      193
+access_control            0.9059  0.6937  0.7857  0.9727      111
+front_running             0.7109  0.7732  0.7407  0.9789      194
+denial_of_service         0.9215  0.9439  0.9326  0.9963      535
+bad_randomness            0.0000  0.0000  0.0000    n/a          0
+--------------------------------------------------------
+macro F1 (supported classes only): 0.8638
+macro F1 (all classes):            0.7558
+weighted F1:                       0.8533
+micro F1:                          0.9306
+class              precision  recall  F1  AUROC  support
+--------------------------------------------------------
+reentrancy                0.9317  0.9446  0.9381  0.9893     1083
+arithmetic                0.9722  0.9856  0.9788  0.9908     1736
+unchecked_call            0.8839  0.9252  0.9041  0.9920      214
+timestamp                 0.6979  0.8497  0.7664  0.9864      193
+access_control            0.9059  0.6937  0.7857  0.9727      111
+front_running             0.7109  0.7732  0.7407  0.9789      194
+denial_of_service         0.9215  0.9439  0.9326  0.9963      535
+bad_randomness            0.0000  0.0000  0.0000    n/a          0
+--------------------------------------------------------
+macro F1 (supported classes only): 0.8638
+macro F1 (all classes):            0.7558
+weighted F1:                       0.8533
+micro F1:                          0.9306

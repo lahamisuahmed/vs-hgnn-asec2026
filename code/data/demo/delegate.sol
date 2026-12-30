@@ -1,0 +1,1 @@
+pragma solidity ^0.8.19; contract D { function d(address t, bytes calldata x) external { t.delegatecall(x); } }

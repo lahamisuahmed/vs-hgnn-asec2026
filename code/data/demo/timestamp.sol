@@ -1,0 +1,1 @@
+pragma solidity ^0.8.19; contract T { function a() external view returns(uint){ return block.timestamp; } }

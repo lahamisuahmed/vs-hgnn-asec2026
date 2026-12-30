@@ -1,0 +1,1 @@
+pragma solidity ^0.8.19; contract R { mapping(address=>uint) b; function w() external { payable(msg.sender).call{value:1 ether}(""); b[msg.sender] = 0; } }

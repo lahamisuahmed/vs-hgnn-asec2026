@@ -1,0 +1,13 @@
+{
+  "thresholds": {
+    "reentrancy": 0.65,
+    "arithmetic": 0.4,
+    "unchecked_call": 0.95,
+    "timestamp": 0.9,
+    "access_control": 0.95,
+    "front_running": 0.95,
+    "denial_of_service": 0.9,
+    "bad_randomness": 0.5
+  },
+  "source": "validation"
+}
